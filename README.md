@@ -2,6 +2,10 @@
 
 An MCP server that tracks and analyzes DEX liquidity pools to power intelligent DeFi agents and automated strategies.
 
+<a href="https://glama.ai/mcp/servers/@kukapay/liquidity-pools-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/liquidity-pools-mcp/badge" alt="liquidity-pools-mcp MCP server" />
+</a>
+
 ![GitHub License](https://img.shields.io/github/license/kukapay/liquidity-pools-mcp)
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
@@ -88,4 +92,3 @@ Fetch the liquidity pools for token 0xe6DF05CE8C8301223373CF5B969AFCb1498c5528 o
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
